@@ -187,6 +187,14 @@ if (document.getElementById('visitor-stats') && window.location.hostname === 'yh
     tracker.fetchPriority = 'low';
     tracker.referrerPolicy = 'strict-origin-when-cross-origin';
     tracker.src = 'https://mapmyvisitors.com/map.js?d=797PMRp4sbgyKqXnmbCBQykWBJkOC9WSWvxms4WyGq0&cl=ffffff&w=a';
+    new MutationObserver(() => {
+      const summary = container.querySelector('.mapmyvisitors-visitors')?.textContent.trim();
+      const period = container.querySelector('.mapmyvisitors-date')?.textContent.trim();
+      if (summary && /\d/.test(summary)) {
+        document.getElementById('visitor-stats').title =
+          `Visitor statistics · ${summary}${period ? ' · ' + period : ''}`;
+      }
+    }).observe(container, { childList: true, subtree: true, characterData: true });
     container.append(tracker);
     document.body.append(container);
   };
