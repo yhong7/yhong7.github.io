@@ -20,4 +20,6 @@
 
 - `shmtu-logo.png`：上海海事大学官方图库提供的校徽 PNG，保持原图与比例。素材页：https://scm.shmtu.edu.cn/photo/2022/0609/c10555a175554/page.htm ，原图：https://scm.shmtu.edu.cn/_upload/article/images/db/3f/f91698804c8fa1d3a81e28e0454d/497c3e37-0a7a-4e54-ab0c-6b23f6db97cb.png 。图片来源：上海海事大学。
 
-- 2026-11-29：用户再次指定快手仅使用纯橙色图标，页面改用 `kuaishou-icon.webp`（由官方纯图形 PNG 等比缩小为 128×128 并无损编码），不显示带“快手”字样的 wordmark 图片。用户指定以现有“智”标识作为实验室链接图标，链接至 `https://ml-dm-tju.pages.dev/`（网站名称 Lab of Machine Learning and Data Mining），不将该标识描述成新绘制的实验室专属 logo。
+- 2026-11-29：用户再次指定快手仅使用纯橙色图标，About 标签改用 `kuaishou-icon.webp`（由官方纯图形 PNG 等比缩小为 128×128 并无损编码），该标签不显示带“快手”字样的 wordmark 图片；News 保留原有标识。用户指定以现有“智”标识作为实验室链接图标，链接至 `https://ml-dm-tju.pages.dev/`（网站名称 Lab of Machine Learning and Data Mining），不将该标识描述成新绘制的实验室专属 logo。
+
+- `tju-cic-mark.webp`：仅供 About 实验室标签使用，从官方“智”标识去除白色底与空白边缘并恢复抗锯齿透明度，保留蓝色图形及比例，不重新绘制。原始官方 PNG 与原有论文区标识保持不变。

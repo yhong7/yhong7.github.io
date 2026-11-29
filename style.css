@@ -176,23 +176,18 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}a:focus-visible,button:focus
 
 #mapmyvisitors-container{display:none}
 
-/* Institutional highlights with the original marks and restrained hover lift. */
-.org-tag{--org-text:#1f69a2;--org-bg:#edf5fd;--org-hover:#e1eefb;--org-shadow:rgba(37,91,145,.16)}
-.org-tag--company{--org-text:#bf5319;--org-bg:#fff1e8;--org-hover:#ffe6d7;--org-shadow:rgba(205,98,36,.17)}
-.org-tag--lab{--org-text:#337487;--org-bg:#eaf5f5;--org-hover:#dceff0;--org-shadow:rgba(37,111,126,.17)}
-.page__content a.org-tag{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:2px 8px;border-radius:6px;background:var(--org-bg);color:var(--org-text);font-weight:700;line-height:1.5;vertical-align:baseline;text-decoration:none;box-shadow:0 0 0 rgba(0,0,0,0);transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
-.page__content a.org-tag:hover,.page__content a.org-tag:focus-visible{color:var(--org-text);background:var(--org-hover);box-shadow:0 5px 14px var(--org-shadow);transform:translateY(-2px);text-decoration:none}
-.org-tag__name{min-width:0;overflow-wrap:break-word}
-.org-tag .org-tag__icon{display:block;flex:0 0 auto;width:1.35em;height:1.35em;object-fit:contain;margin:0;box-shadow:none;border-radius:2px}
-.org-tag--company .org-tag__icon{width:1.5em;height:1.5em}
-.org-tag .org-tag__seal{display:inline-block;flex:0 0 auto;position:relative;width:1.3em;height:1.3em;overflow:hidden;border-radius:50%;margin:0}
-.org-tag .org-tag__seal img{position:absolute;display:block;width:120.77922%;height:113.63636%;max-width:none;left:-10.38961%;top:-8.76623%;margin:0;object-fit:fill;box-shadow:none}
+/* Inline affiliation highlights are limited to the About biography. */
+#about .bio .org-tag{--org-text:#1f69a2;--org-bg:#edf5fd;--org-hover:#e1eefb;--org-shadow:rgba(37,91,145,.16)}
+#about .bio .org-tag--company{--org-text:#bf5319;--org-bg:#fff1e8;--org-hover:#ffe6d7;--org-shadow:rgba(205,98,36,.17)}
+#about .bio .org-tag--lab{--org-text:#337487;--org-bg:#eaf5f5;--org-hover:#dceff0;--org-shadow:rgba(37,111,126,.17)}
+#about .bio a.org-tag{display:inline-flex;align-items:center;justify-content:center;gap:6px;max-width:100%;padding:3px 8px;border-radius:6px;background:var(--org-bg);color:var(--org-text);font-weight:700;line-height:1.35;vertical-align:middle;text-decoration:none;box-shadow:none;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+#about .bio a.org-tag:hover,#about .bio a.org-tag:focus-visible{color:var(--org-text);background:var(--org-hover);box-shadow:0 5px 14px var(--org-shadow);transform:translateY(-2px);text-decoration:none}
+#about .org-tag__name{display:block;min-width:0;line-height:1.35;overflow-wrap:break-word}
+#about .org-tag .org-tag__icon{display:block;flex:none;width:1.25em;height:1.25em;object-fit:contain;margin:0;padding:0;border:0;border-radius:0;background:transparent}
+#about .org-tag--company .org-tag__icon{width:1.4em;height:1.4em}
+.page__content #about a.org-tag img,.page__content #about a.org-tag:hover img,.page__content #about a.org-tag:focus-visible img{box-shadow:none!important;background:transparent!important;outline:none;border:0;filter:none}
+#about .org-tag .org-tag__seal{display:block;flex:none;position:relative;width:1.3em;height:1.3em;overflow:hidden;border-radius:50%;margin:0}
+#about .org-tag .org-tag__seal img{position:absolute;display:block;width:120.77922%;height:113.63636%;max-width:none;left:-10.38961%;top:-8.76623%;margin:0;object-fit:fill}
 .bio-current{margin-top:10px}
-.news-list .org-tag{margin:0 2px}
-.news-list .org-tag__seal{width:1.6em;height:1.6em}
-.news-list .org-tag--company .org-tag__icon{width:1.75em;height:1.75em}
-.education-row h3 .org-tag{padding:2px 8px;margin-left:-8px}
-.conference .title .affiliation-link{padding:3px;border-radius:6px;background:#edf5f7;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
-.conference .title .affiliation-link:hover,.conference .title .affiliation-link:focus-visible{transform:translateY(-2px);background:#dfedf2;box-shadow:0 5px 14px rgba(37,111,126,.16)}
-@media(max-width:640px){.page__content a.org-tag{padding:2px 6px;gap:5px}.bio .org-tag{vertical-align:middle}.education-row h3 .org-tag{margin-left:-6px}}
-@media(prefers-reduced-motion:reduce){.page__content a.org-tag,.conference .title .affiliation-link{transition:none}.page__content a.org-tag:hover,.page__content a.org-tag:focus-visible,.conference .title .affiliation-link:hover,.conference .title .affiliation-link:focus-visible{transform:none}}
+@media(max-width:640px){#about .bio a.org-tag{padding:3px 6px;gap:5px}}
+@media(prefers-reduced-motion:reduce){#about .bio a.org-tag{transition:none}#about .bio a.org-tag:hover,#about .bio a.org-tag:focus-visible{transform:none}}
