@@ -173,21 +173,23 @@ document.querySelectorAll('.paper-placeholder-link').forEach(link => {
   link.addEventListener('click', event => event.preventDefault());
 });
 
-// Count production page loads without rendering a map or blocking the page.
+// Load the official counter after the page is usable, without a visible map.
 if (document.getElementById('visitor-stats') && window.location.hostname === 'yhong7.github.io') {
-  const recordVisit = () => {
-    if (document.getElementById('mapmyvisitors-pixel')) return;
-    const tracker = new Image(1, 1);
-    tracker.id = 'mapmyvisitors-pixel';
-    tracker.alt = '';
-    tracker.hidden = true;
-    tracker.decoding = 'async';
-    tracker.loading = 'eager';
+  const installVisitorTracker = () => {
+    if (document.getElementById('mapmyvisitors')) return;
+    const container = document.createElement('div');
+    container.id = 'mapmyvisitors-container';
+    container.hidden = true;
+    const tracker = document.createElement('script');
+    tracker.id = 'mapmyvisitors';
+    tracker.type = 'text/javascript';
+    tracker.async = true;
     tracker.fetchPriority = 'low';
     tracker.referrerPolicy = 'strict-origin-when-cross-origin';
-    tracker.src = 'https://mapmyvisitors.com/map.png?d=797PMRp4sbgyKqXnmbCBQykWBJkOC9WSWvxms4WyGq0&cl=ffffff';
-    document.body.append(tracker);
+    tracker.src = 'https://mapmyvisitors.com/map.js?d=797PMRp4sbgyKqXnmbCBQykWBJkOC9WSWvxms4WyGq0&cl=ffffff&w=a';
+    container.append(tracker);
+    document.body.append(container);
   };
-  if (document.readyState === 'complete') recordVisit();
-  else window.addEventListener('load', recordVisit, { once: true });
+  if (document.readyState === 'complete') installVisitorTracker();
+  else window.addEventListener('load', installVisitorTracker, { once: true });
 }

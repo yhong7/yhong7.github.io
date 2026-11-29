@@ -174,4 +174,4 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}a:focus-visible,button:focus
 .visitor-stats-label{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:640px){.visitor-stats{right:12px;bottom:12px;width:36px;height:36px;border-radius:9px}}
 
-#mapmyvisitors-pixel{display:none}
+#mapmyvisitors-container{display:none}
