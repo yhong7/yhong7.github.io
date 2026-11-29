@@ -194,3 +194,8 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}a:focus-visible,button:focus
 
 #about .bio .org-tag--award{--org-text:#b24750;--org-bg:#fdf0f1;--org-hover:#fbe1e5;--org-shadow:rgba(175,57,70,.17)}
 #about .org-tag__symbol{display:block;flex:none;width:1.2em;height:1.2em;color:inherit}
+
+/* Give wrapped affiliation tags enough breathing room between lines. */
+#about .bio{line-height:1.95}
+#about .bio a.org-tag{margin:4px 0}
+#about .bio + .bio{margin-top:14px}

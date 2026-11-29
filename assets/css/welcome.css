@@ -1,0 +1,16 @@
+/* Handwritten greeting: local vector artwork, soft light, and one writing pass. */
+.welcome-banner{--welcome-paper:#fff;--welcome-ink:#684a8c;min-height:clamp(175px,18vw,240px);background:#f2f0fa;background-size:auto;animation:none;color:var(--welcome-ink)}
+.welcome-banner:after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,var(--welcome-paper),transparent 38%)}
+.welcome-banner .welcome-greeting{position:absolute;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.welcome-banner .welcome-cloud{position:absolute;width:70%;height:155%;border-radius:50%;filter:blur(34px);opacity:.7;animation:welcome-soft-light 42s ease-in-out infinite alternate;background:#dbb6ca;left:-20%;top:-85%}
+.welcome-banner .welcome-cloud--blue{background:#becdf0;left:50%;top:-20%;animation-delay:-18s;animation-direction:alternate-reverse}
+.welcome-banner .welcome-cloud--peach{background:#f3c5b6;left:5%;top:35%;width:55%;height:85%;animation-delay:-30s}
+@keyframes welcome-soft-light{0%{transform:translate(-8%,0) scale(1)}50%{transform:translate(12%,12%) scale(1.08)}100%{transform:translate(25%,-8%) scale(.92)}}
+.welcome-banner .welcome-writing-area{width:min(76%,570px);position:relative;z-index:2;transform:rotate(-2deg);margin-top:-5px}
+.welcome-banner .welcome-writing{position:static;left:auto;bottom:auto;width:100%;height:auto;display:block;overflow:visible}
+.welcome-banner .ink{fill:var(--welcome-ink)}
+.welcome-banner .welcome-pen{position:absolute;left:0;top:0;width:11px;height:66px;pointer-events:none;opacity:0;transform:translate(-5px,-65px) rotate(29deg);transform-origin:5px 65px;filter:drop-shadow(3px 3px 3px #29203525)}
+.welcome-banner .welcome-pen:before{content:'';position:absolute;left:1px;top:0;width:9px;height:49px;background:linear-gradient(90deg,#302d39,#71677d 45%,#38313f);border-radius:4px 4px 1px 1px;border-bottom:3px solid #c4a47b;box-sizing:border-box}
+.welcome-banner .welcome-pen:after{content:'';position:absolute;bottom:0;left:1px;width:9px;height:18px;background:linear-gradient(90deg,#b08d60,#e9d2a4 50%,#b08d60);clip-path:polygon(0 0,100% 0,55% 100%,45% 100%)}
+@media(max-width:640px){.welcome-banner{min-height:165px}.welcome-banner .welcome-writing-area{width:88%}.welcome-banner .welcome-pen{scale:.8}}
+@media(prefers-reduced-motion:reduce){.welcome-banner .welcome-cloud{animation:none}.welcome-banner .welcome-pen{display:none}}
