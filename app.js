@@ -172,3 +172,22 @@ figureDialog.addEventListener('close', () => {
 document.querySelectorAll('.paper-placeholder-link').forEach(link => {
   link.addEventListener('click', event => event.preventDefault());
 });
+
+// Count production page loads without rendering a map or blocking the page.
+if (document.getElementById('visitor-stats') && window.location.hostname === 'yhong7.github.io') {
+  const recordVisit = () => {
+    if (document.getElementById('mapmyvisitors-pixel')) return;
+    const tracker = new Image(1, 1);
+    tracker.id = 'mapmyvisitors-pixel';
+    tracker.alt = '';
+    tracker.hidden = true;
+    tracker.decoding = 'async';
+    tracker.loading = 'eager';
+    tracker.fetchPriority = 'low';
+    tracker.referrerPolicy = 'strict-origin-when-cross-origin';
+    tracker.src = 'https://mapmyvisitors.com/map.png?d=797PMRp4sbgyKqXnmbCBQykWBJkOC9WSWvxms4WyGq0&cl=ffffff';
+    document.body.append(tracker);
+  };
+  if (document.readyState === 'complete') recordVisit();
+  else window.addEventListener('load', recordVisit, { once: true });
+}
