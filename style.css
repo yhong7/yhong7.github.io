@@ -1,0 +1,161 @@
+/* Personal content and responsive adjustments on top of the upstream MIT template. */
+html{scroll-behavior:smooth;scroll-padding-top:82px}a:focus-visible,button:focus-visible{outline:3px solid #82a9e8;outline-offset:4px}.skip{position:fixed;top:-100px;left:15px;z-index:100;background:#fff;padding:12px}.skip:focus{top:10px}.masthead .greedy-nav{display:flex;align-items:center;gap:12px}.masthead .greedy-nav ul.visible-links{display:flex;flex:1;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.masthead .greedy-nav ul.visible-links::-webkit-scrollbar{display:none}.masthead .greedy-nav .language{display:block;position:static;width:auto;height:auto;margin-left:auto;flex:0 0 auto;background:#fff;border:1px solid #ddd;border-radius:4px;color:#666;padding:5px 9px;font-size:11px;line-height:1.4}.masthead .greedy-nav a.active{color:#224b8d}.masthead .greedy-nav a.active:before{background:#224b8d;transform:scaleX(1)}.sidebar{position:sticky;top:85px}.author__avatar img{width:175px;height:175px;object-fit:cover;object-position:50% 25%;background:#fff}.profile-major{font-size:12px!important;margin:0 0 7px!important;color:#73797e}.profile-dates{font-size:11px!important;color:#888;margin:0 0 16px!important}.welcome-banner{position:relative;isolation:isolate;background:linear-gradient(105deg,#d08283 0%,#a48b9f 50%,#8292be 100%);min-height:170px;display:flex;align-items:center;justify-content:center;margin:0 0 30px;overflow:hidden}.welcome-banner h1{border:0;color:white;text-align:center;line-height:1.35;font-size:2rem;font-family:"Trebuchet MS",Helvetica,sans-serif;margin:0!important;padding:20px 20px 45px!important;z-index:1}.welcome-banner h1:before{display:none}.welcome-banner svg{position:absolute;bottom:-1px;left:0;width:100%;height:40px}.homepage-section{margin-bottom:35px}.homepage-section h1{scroll-margin-top:82px}.homepage-section h2{font-size:1.2rem;margin-top:1.2em}.research-list{margin-top:10px}.research-list li{margin-bottom:8px}.news-row{display:flex;align-items:baseline;gap:15px;margin:10px 0}.news-row time{min-width:70px;color:#666;font-weight:bold}.news-row p{margin:0}.news-dot{display:none}.venue-summary{display:flex;align-items:center;gap:60px;flex-wrap:wrap;margin:23px 0 28px;padding:0 8px}.venue-count{display:flex;align-items:center;gap:17px}.venue-count>span:last-child{font-size:20px;font-weight:700;color:#8b4513}.venue-wordmark{font-weight:700;font-size:35px;line-height:1.2;color:#213e5c}.venue-wordmark.neurips{letter-spacing:-1.3px;color:#33444e}.venue-wordmark.ieee{font-family:Georgia,serif;color:#00629b;font-style:italic}.venue-wordmark small{font-size:20px;font-style:normal;margin-left:5px}.publication-subheading{border-left:4px solid #4285f4;padding-left:12px;margin:25px 0 12px!important;display:flex;align-items:center;gap:13px;font-size:1.2rem}.paper-count{color:#8b4513}.conference .pub-content{min-width:0;padding-right:12px}.conference .pub-thumb{align-self:center}.conference .pub-row{max-width:none;margin:10px 22px 18px;padding:20px 14px;align-items:center}.conference .title{margin-bottom:4px}.conference .author{line-height:1.5;margin-bottom:4px}.conference .periodical{line-height:1.45}.conference .publication-status{font-family:"Trebuchet MS",Helvetica,sans-serif;font-size:10px;color:#7b8085;margin-top:5px}.conference .scroll-window{max-height:none}.conference .bibtex-drawer{margin:0 22px 15px;max-width:none}.bibtex-drawer[hidden]{display:none}.conference .bibtex-card__code{white-space:pre-wrap;overflow-wrap:anywhere}.conference .figure-link{position:relative;display:block;cursor:zoom-in}.conference .figure-link:hover img{box-shadow:0 10px 20px rgba(0,0,0,.18)}.image-zoom{position:absolute;right:7px;bottom:7px;background:rgba(50,55,63,.55);color:white;font-size:13px;border-radius:50%;width:23px;height:23px;display:flex;justify-content:center;align-items:center}.conference .pub-row .abbr.pub-thumb .badge{white-space:nowrap;z-index:1}.conference .journal .badge,.journal .pub-thumb .badge{background:linear-gradient(135deg,#6284de,#7060a5)}.education-row{display:flex;align-items:center;gap:18px;margin:20px 0}.education-row h3{margin:0 0 5px;font-size:1rem}.education-row p{margin:0}.school-mark{width:58px;height:65px;border:1px solid #bac8d5;background:#f7f9fb;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;color:#456886;flex-shrink:0}.school-mark span{font-family:monospace;font-size:8px;letter-spacing:3px}.education-date{font-size:12px;margin-left:auto;white-space:nowrap;color:#777}.education-date span{display:block;font-size:10px;color:#999;text-align:right}.muted{font-size:12px;color:#999}.award-row{display:flex;gap:15px;align-items:center;margin:20px 0}.award-row h3{font-size:1rem;margin:0 0 4px}.award-row p{margin:0;color:#888;font-size:12px}.award-icon{font-size:28px;color:#b28b4d}.page__content footer{margin-top:35px;padding:22px 0;border-top:1px solid #eee;text-align:center;font-size:11px;color:#888}.page__content footer a{font-weight:400;color:#777}.footer-divider{margin:0 8px}.page__content a{font-weight:700}.page__content .pub-button{font-weight:600}.page__content .pub-content .title a{color:#2a72d4}#figure-dialog{border:0;border-radius:12px;padding:20px 20px 10px;max-width:95vw;max-height:95vh;background:#fff;box-shadow:0 20px 90px #0005;overflow:auto}#figure-dialog::backdrop{background:rgba(20,27,39,.78)}#figure-dialog img{display:block;max-width:calc(95vw - 40px);max-height:calc(90vh - 60px);width:auto;height:auto;object-fit:contain;margin:auto}.figure-close{position:absolute;right:6px;top:5px;border:0;border-radius:50%;width:32px;height:32px;background:#f0f1f4;color:#333;font-size:25px;line-height:1;cursor:pointer}.figure-help{margin:8px 0 0;text-align:center;color:#999;font-size:11px}body.figure-open{overflow:hidden}
+@media(min-width:1280px){#main,.masthead__inner-wrap{max-width:1280px}.conference .pub-row .abbr.pub-thumb{flex-basis:36%;max-width:36%}.conference .pub-row{margin-left:30px;margin-right:30px}.conference .title{font-size:1.25rem}.conference .author{font-size:1.05rem}.conference .periodical{font-size:1.02rem}.welcome-banner{min-height:180px}}
+@media(min-width:925px) and (max-width:1279px){.conference .pub-row .abbr.pub-thumb{flex:0 0 36%;max-width:36%;padding:0 8px}.conference .pub-row{margin:10px 12px 16px;gap:8px;padding:18px 10px}.conference .title{font-size:1.07rem}.conference .pub-content{padding-left:4px}.sidebar .author__name{font-size:1.2em}}
+@media(max-width:924px){.sidebar{position:static}.profile_box{flex-wrap:wrap;gap:12px}.author__avatar{width:95px}.author__avatar img{width:95px;height:95px;min-width:0;padding:3px;border:1px solid #eee}.author__content{padding-left:0;flex:1}.author__urls-wrapper{display:block;width:100%}.author__urls{position:static;display:flex;background:none;border:0;box-shadow:none;padding:0;gap:22px}.author__urls:before,.author__urls:after{display:none}.profile-dates{margin-bottom:0!important}.profile-major{margin-bottom:4px!important}.author__bio{margin-bottom:4px}.welcome-banner{margin-top:20px;min-height:145px}.welcome-banner h1{font-size:1.8rem}.masthead__menu-item--lg{padding-right:0}.greedy-nav .visible-links a{margin:0 10px}.conference .pub-row{margin:10px 12px 15px}.conference .pub-row .abbr.pub-thumb{flex:0 0 36%;max-width:36%;padding:0 10px}.conference .title{font-size:1.15rem}.conference .author{font-size:1rem}}
+@media(max-width:640px){html{scroll-padding-top:78px}.masthead .greedy-nav{gap:3px}.masthead .greedy-nav .language{font-size:10px;padding:4px}.masthead .greedy-nav ul.visible-links a{font-size:12px;margin:0 9px}.masthead__menu-item--lg{display:none}.welcome-banner h1{font-size:1.6rem}.welcome-banner{min-height:135px}.venue-summary{gap:28px;margin:20px 0}.venue-wordmark{font-size:28px}.venue-wordmark small{font-size:17px}.venue-count{gap:10px}.venue-count>span:last-child{font-size:17px}.conference .pub-row{flex-direction:column;margin:12px 8px 16px;padding:24px 14px 18px;gap:18px}.conference .pub-row .abbr.pub-thumb{flex:0 0 auto;max-width:100%;width:100%;padding:0 7px}.conference .pub-row .abbr.pub-thumb img{max-height:310px;object-fit:contain;box-shadow:0 5px 16px #0001}.conference .pub-content{padding:0;width:100%}.conference .pub-row .abbr.pub-thumb .badge{left:0;top:-15px;font-size:.95rem}.conference .title{font-size:1.14rem}.conference .author{font-size:1rem}.conference .links-row{flex-wrap:wrap}.conference .bibtex-drawer{margin:0 8px 16px}.news-row{font-size:14px;gap:8px}.news-row time{min-width:65px}.education-row{gap:12px;flex-wrap:wrap}.education-date{margin-left:70px;font-size:11px}.education-date span{display:inline;margin-left:6px}.author__name{font-size:1.3em}.publication-subheading{font-size:1.1rem!important}.page__content h1{font-size:1.35em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Unaltered official venue image assets, stored and served locally. */
+.venue-summary .official-venue-logo{display:inline-flex;align-items:center;text-decoration:none;flex-shrink:0}
+.venue-summary .official-venue-logo img{display:block;height:60px;width:auto;max-width:220px;object-fit:contain;box-shadow:none!important;margin:0}
+.venue-summary .official-venue-logo.ieee img{height:50px;max-width:185px}
+.venue-inline-logo{display:inline-block;height:20px;width:auto;max-width:65px;object-fit:contain;vertical-align:middle;margin:0 5px 2px 0;box-shadow:none!important}
+@media(max-width:640px){.venue-summary{gap:30px}.venue-summary .official-venue-logo img{height:46px;max-width:155px}.venue-summary .official-venue-logo.ieee img{height:38px;max-width:135px}.venue-count{gap:12px}}
+
+/* Official Tianjin University and College of Intelligence and Computing marks. */
+.conference .title .affiliation-link{display:inline-block;vertical-align:middle;margin-right:5px;line-height:1;text-decoration:none}
+.conference .title .affiliation-logo{display:block;height:28px;width:auto;max-width:30px;object-fit:contain;margin:0;box-shadow:none!important}
+.school-logo{display:block;flex:0 0 72px;line-height:0}
+.school-logo img{display:block;width:72px;height:72px;object-fit:contain;box-shadow:none!important}
+@media(max-width:640px){.conference .title .affiliation-logo{height:25px}.school-logo{flex-basis:58px}.school-logo img{width:58px;height:58px}}
+
+/* Dated honors, with English award names supplied by the owner. */
+.award-row{align-items:flex-start;gap:14px;padding:4px 0}
+.award-row + .award-row{border-top:1px solid #f0f0f0;padding-top:17px}
+.award-details{flex:1;min-width:0}
+.award-row .award-details h3{line-height:1.5;margin-bottom:3px}
+.award-row .award-details p{line-height:1.6;color:#777;font-size:13px}
+.award-date{flex-shrink:0;white-space:nowrap;font-size:12px;color:#777;margin-left:12px;padding-top:3px}
+.award-row .award-icon{line-height:1.2;font-size:24px;padding-top:2px}
+@media(max-width:640px){.award-row{gap:10px;flex-wrap:wrap}.award-details{flex-basis:calc(100% - 34px)}.award-date{margin-left:34px;padding-top:0;margin-top:-3px;font-size:11px}.award-row .award-details p{font-size:12px}}
+
+/* Lively news announcements, following the upstream scroll-window layout. */
+.news .scroll-window{max-height:320px;overflow-y:auto;padding:8px 16px;border:1px solid #eaeaea;border-radius:12px;background:#fff;box-shadow:inset 0 1px 0 #ffffff99,0 6px 14px #0000000a}
+.news .scroll-window::-webkit-scrollbar{width:8px}
+.news .scroll-window::-webkit-scrollbar-thumb{background:#ddd;border-radius:4px}
+.news-list{margin:0!important;padding-left:24px!important}
+.news-list li{margin:13px 0!important;padding-left:1px;line-height:1.9}
+.news-list time{font-weight:700;white-space:nowrap;margin-right:5px;font-variant-numeric:tabular-nums}
+.news-emoji{white-space:nowrap}
+.news-venue,.news-highlight{color:#8b0000}
+.news-list a{color:#224b8d;text-underline-offset:3px}
+.news-list .news-logo{display:inline-block;width:auto;height:40px;max-width:150px;vertical-align:middle;object-fit:contain;margin:0 6px 3px 6px;box-shadow:none!important}
+.news-list .ctsoc-news-logo{height:34px;max-width:120px}
+.news-list .university-news-logo{height:38px}
+.news-list abbr{border:0;text-decoration:none}
+@media(max-width:640px){.news .scroll-window{max-height:350px;padding:7px 9px}.news-list{padding-left:20px!important}.news-list li{font-size:14px;line-height:1.85}.news-list .news-logo{height:34px;max-width:125px;margin-left:3px;margin-right:4px}.news-list .ctsoc-news-logo{height:29px;max-width:100px}.news-list .university-news-logo{height:34px}}
+
+.news-venue-group{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;vertical-align:middle}.news-venue{white-space:nowrap}
+
+.publications-list .journal-paper .pub-thumb .badge{background:linear-gradient(135deg,#6284de,#7060a5)}
+
+.news .news-scroll-hint{font-size:12px;color:#777;margin:6px 0 0!important}
+
+/* Quiet, integrated citation panels. */
+.publications-list .pub-row{flex-wrap:wrap}
+.publications-list .pub-row>.bib-panel{flex:0 0 100%;width:100%;min-width:0;max-width:none;margin:0}
+.publications-list .bibtex-card{margin-top:3px;border:1px solid #e3e7ed;border-radius:8px;background:#f7f9fb;box-shadow:none;transition:opacity .16s ease,transform .16s ease}
+.publications-list .bibtex-card__header{min-height:42px;padding:7px 12px;background:#fafbfc;border-bottom:1px solid #e3e7ed;color:#586576}
+.publications-list .bibtex-card__title{font-family:"Trebuchet MS",Helvetica,sans-serif;font-size:11px;font-weight:600;letter-spacing:.3px;gap:7px}
+.bibtex-title-icon{font-family:monospace;font-size:13px;font-weight:500;color:#8b96a6}
+.bibtex-card__actions{display:flex;align-items:center;gap:8px}
+.publications-list .bibtex-copy{font-family:"Trebuchet MS",Helvetica,sans-serif;font-size:11px;font-weight:500;letter-spacing:0;line-height:1.5;gap:6px;padding:4px 9px;border:1px solid #dce2e9;border-radius:5px;background:#fff;color:#526276;min-width:105px;justify-content:center;transition:background .15s ease,border-color .15s ease}
+.publications-list .bibtex-copy:hover{background:#f0f4f8;border-color:#becada}
+.publications-list .bibtex-copy:active{transform:none}
+.publications-list .bibtex-copy.copied{background:#edf7f0;border-color:#bdd9c7;color:#37724d}
+.publications-list .bibtex-copy i{font-size:11px}
+.bib-close{display:flex;align-items:center;justify-content:center;width:26px;height:26px;padding:0;background:transparent;border:0;border-radius:4px;color:#929cab;font:20px/1 Arial,sans-serif;cursor:pointer}
+.bib-close:hover{background:#edf0f4;color:#536277}
+.publications-list .bibtex-card__code{max-height:260px;margin:0;padding:14px 16px;background:#f7f9fb;color:#3b4a5b;font:12px/1.7 "SFMono-Regular",Consolas,"Liberation Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;tab-size:2;scrollbar-width:thin;scrollbar-color:#cbd4df transparent}
+.publications-list .bibtex-card__code code{font:inherit;color:inherit;white-space:inherit;overflow-wrap:inherit}
+.bib-type{color:#80659c}.bib-key{color:#356888}.bib-field{color:#4b7e72}.bib-punctuation{color:#8c97a5}
+@media(max-width:640px){.publications-list .bibtex-card__header{padding:7px 9px}.publications-list .bibtex-card__code{font-size:11px;padding:12px;max-height:240px}.publications-list .bibtex-copy{font-size:10px;min-width:95px}.bibtex-card__actions{gap:4px}}
+@media(min-width:641px){.publications-list .pub-content{flex:1 1 0;min-width:0}}
+
+/* Mouse focus adds no extra tint; keyboard focus remains visible. */
+.publications-list .pub-button:hover,
+.publications-list .pub-button:focus{filter:none;box-shadow:none!important}
+.publications-list .pub-button:focus:not(:focus-visible){outline:none}
+
+/* Expanded citation state is distinct from the transient mouse-focus effect. */
+.publications-list .pub-button.bibtex-toggle.is-active{background:#edf2f9;color:#3e5d88;box-shadow:inset 0 0 0 1px #cbd8ea!important}
+.publications-list .pub-button.bibtex-toggle.is-active:before{color:#6681a7}
+
+/* Distinct platform colors, independent of BibTeX's expanded state. */
+.publications-list .pub-button.ieee-xplore{background:#e1f2ee;color:#147568}
+.publications-list .pub-button.openreview{background:#fff0dd;color:#a35e18}
+.publication-note{font-size:12px;color:#777;margin:0 0 12px}
+.publications-list .equal-contribution{text-decoration:none;border:0;cursor:help;margin-left:1px}
+.publications-list .submission-paper .badge{background:linear-gradient(135deg,#738091,#596879)}
+@media(max-width:640px){.publications-list .submission-paper .badge{font-size:.82rem}}
+
+/* Center the desktop layout with more breathing room on both sides. */
+@media(min-width:925px){
+  #main,.masthead__inner-wrap{width:88%;max-width:1280px;margin-left:auto;margin-right:auto}
+}
+
+.publications-list .pub-button.local-pdf{background:#e8f0fe;color:#1a73e8}
+
+
+.news-venue-group.tce-news-venue{max-width:100%;flex-wrap:wrap;row-gap:2px}
+@media(max-width:640px){.tce-news-venue .news-venue{white-space:normal}}
+
+
+.news-list .kuaishou-news-logo{height:30px;width:auto;max-width:95px}
+@media(max-width:640px){.news-list .kuaishou-news-logo{height:27px;width:auto;max-width:82px}}
+
+/* Crop only the official seal's outer white margin at display time. */
+.tju-logo-crop{position:relative;overflow:hidden}
+.news-list .university-logo-frame{display:inline-block;width:50px;height:50px;vertical-align:middle;margin:0 6px 3px}
+.school-logo.tju-logo-crop{flex:0 0 88px;width:88px;height:88px}
+.news-list .tju-logo-crop img,.school-logo.tju-logo-crop img{position:absolute;display:block;width:120.77922%;height:113.63636%;max-width:none;left:-10.38961%;top:-8.76623%;margin:0;object-fit:fill;box-shadow:none!important}
+@media(max-width:640px){.news-list .university-logo-frame{width:44px;height:44px;margin:0 4px 3px}.school-logo.tju-logo-crop{flex-basis:72px;width:72px;height:72px}.education-row .education-date{margin-left:84px}}
+
+/* Make education and honor dates as legible as the surrounding content. */
+.education-date,.award-date{font-size:16px;font-weight:500;line-height:1.5;color:#666}
+.education-date span{font-size:13px;color:#888}
+.school-logo.shmtu-logo{flex:0 0 88px;width:88px;height:88px}
+.school-logo.shmtu-logo img{display:block;width:88px;height:88px;max-width:none;object-fit:contain}
+.education-row + .education-row{padding-top:18px;border-top:1px solid #f0f0f0}
+@media(max-width:640px){.education-date,.award-date{font-size:14px}.education-date span{font-size:12px}.school-logo.shmtu-logo{flex-basis:72px;width:72px;height:72px}.school-logo.shmtu-logo img{width:72px;height:72px}}
+
+/* Full square portrait with quiet framing and responsive profile spacing. */
+.sidebar .author__avatar{width:184px;max-width:100%;margin:0 0 20px;line-height:0}
+.sidebar .author__avatar img{display:block;width:100%;height:auto;aspect-ratio:1;max-width:184px;min-width:0;object-fit:contain;object-position:center;padding:0;border:0;border-radius:16px;background:#d3cec6;box-shadow:0 6px 20px rgba(38,34,29,.09)}
+@media(max-width:924px){
+  .sidebar .profile_box{display:flex;align-items:center;column-gap:20px;row-gap:16px}
+  .sidebar .author__avatar{flex:0 0 112px;width:112px;margin:0}
+  .sidebar .author__avatar img{border-radius:12px}
+  .sidebar .author__content{flex:1;min-width:0;width:auto;padding:0}
+  .sidebar .author__name{margin-top:0}
+  .sidebar .author__urls-wrapper{flex:0 0 100%}
+  .sidebar .author__urls{margin-top:0;flex-wrap:wrap;column-gap:22px;row-gap:8px}
+}
+@media(max-width:400px){
+  .sidebar .profile_box{column-gap:16px}
+  .sidebar .author__avatar{flex-basis:96px;width:96px}
+}
+
+/* Research evidence links stay within the page; platform links remain buttons. */
+.research-list li{margin-bottom:12px;line-height:1.7}
+.page__content .in-page-link{font-weight:600;text-decoration-line:underline;text-decoration-style:dotted;text-underline-offset:3px}
+.page__content .in-page-link:hover{color:#224b8d;text-decoration-style:solid}
+#fog-paper,#c2mem-paper,#memotrace-paper,#tagn-paper,#news-kuaishou-intern,.education-row[id]{scroll-margin-top:90px}
+.bibliography>li.anchor-highlight>.pub-row{outline:2px solid #a8bfdc;outline-offset:3px;background:#f5f8fc}
+.news-list>li.anchor-highlight,.education-row.anchor-highlight{border-radius:5px;background:#eef4fc;outline:2px solid #a8bfdc;outline-offset:4px}
+
+/* Slow gradient movement and seamless waves; the heading stays still. */
+.welcome-banner{background-size:160% 100%;animation:welcome-gradient-flow 22s ease-in-out infinite alternate}
+.welcome-banner .welcome-waves{height:48px;pointer-events:none}
+.welcome-wave{transform-box:view-box;will-change:transform;animation:welcome-wave-flow linear infinite}
+.welcome-wave-back{animation-duration:30s;animation-delay:-7s}
+.welcome-wave-middle{animation-duration:24s;animation-delay:-11s;animation-direction:reverse}
+.welcome-wave-front{animation-duration:18s;animation-delay:-5s}
+@keyframes welcome-wave-flow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes welcome-gradient-flow{from{background-position:0% 50%}to{background-position:100% 50%}}
+@media(max-width:640px){.welcome-banner .welcome-waves{height:38px}}
+@media(prefers-reduced-motion:reduce){
+ .welcome-banner{background-position:50% 50%}
+ .welcome-wave{transform:none;will-change:auto}
+}
