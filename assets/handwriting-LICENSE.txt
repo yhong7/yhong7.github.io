@@ -1,6 +1,6 @@
 Greeting letterforms derive from Caveat (weight 700).
 Source: https://github.com/google/fonts/tree/main/ofl/caveat
-The greeting uses custom pen paths and a shortened lower serif on the capital I.
+The greeting uses custom pen paths. The capital I retains its original serif length; only its stem tip below the lower serif is trimmed.
 
 Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
 
