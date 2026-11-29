@@ -191,3 +191,6 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}a:focus-visible,button:focus
 .bio-current{margin-top:10px}
 @media(max-width:640px){#about .bio a.org-tag{padding:3px 6px;gap:5px}}
 @media(prefers-reduced-motion:reduce){#about .bio a.org-tag{transition:none}#about .bio a.org-tag:hover,#about .bio a.org-tag:focus-visible{transform:none}}
+
+#about .bio .org-tag--award{--org-text:#b24750;--org-bg:#fdf0f1;--org-hover:#fbe1e5;--org-shadow:rgba(175,57,70,.17)}
+#about .org-tag__symbol{display:block;flex:none;width:1.2em;height:1.2em;color:inherit}
