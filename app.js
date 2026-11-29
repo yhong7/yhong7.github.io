@@ -112,20 +112,61 @@ document.addEventListener('keydown', event => {
 highlightAnchor();
 
 const figureDialog = document.getElementById('figure-dialog');
-const expandedFigure = document.getElementById('figure-expanded');
+let expandedFigure = document.getElementById('figure-expanded');
+const figureStatus = document.getElementById('figure-load-status');
+let figureRequest = 0;
 document.querySelectorAll('.figure-link').forEach(link => {
   link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    expandedFigure.src = link.href;
-    expandedFigure.alt = link.querySelector('img').alt;
-    figureDialog.showModal();
+
+    // A fresh image element cannot keep painting the previous figure during loading.
+    const request = ++figureRequest;
+    const image = new Image();
+    image.id = 'figure-expanded';
+    image.alt = link.querySelector('img').alt;
+    image.decoding = 'async';
+    image.hidden = true;
+    expandedFigure.removeAttribute('src');
+    expandedFigure.replaceWith(image);
+    expandedFigure = image;
+    figureStatus.textContent = language === 'en' ? 'Loading figure…' : '正在加载图片…';
+    figureStatus.hidden = false;
+    figureDialog.classList.add('is-loading');
+    figureDialog.setAttribute('aria-busy', 'true');
+    if (!figureDialog.open) figureDialog.showModal();
     document.body.classList.add('figure-open');
+
+    image.addEventListener('load', async () => {
+      try { await image.decode(); } catch { /* The load event still supports older decoders. */ }
+      if (request !== figureRequest || !figureDialog.open) return;
+      figureDialog.classList.remove('is-loading');
+      figureDialog.setAttribute('aria-busy', 'false');
+      figureStatus.hidden = true;
+      image.hidden = false;
+    }, { once: true });
+    image.addEventListener('error', () => {
+      if (request !== figureRequest || !figureDialog.open) return;
+      figureDialog.classList.remove('is-loading');
+      figureDialog.setAttribute('aria-busy', 'false');
+      figureStatus.textContent = language === 'en'
+        ? 'Couldn’t load this figure. Please close and try again.'
+        : '图片加载失败，请关闭后重试。';
+    }, { once: true });
+    image.src = link.href;
   });
 });
 figureDialog.querySelector('.figure-close').addEventListener('click', () => figureDialog.close());
 figureDialog.addEventListener('click', event => { if (event.target === figureDialog) figureDialog.close(); });
-figureDialog.addEventListener('close', () => document.body.classList.remove('figure-open'));
+figureDialog.addEventListener('close', () => {
+  ++figureRequest;
+  expandedFigure.hidden = true;
+  expandedFigure.removeAttribute('src');
+  figureDialog.classList.remove('is-loading');
+  figureDialog.setAttribute('aria-busy', 'false');
+  figureStatus.hidden = true;
+  document.body.classList.remove('figure-open');
+});
 
 // Pending submissions retain their link styling without navigating.
 document.querySelectorAll('.paper-placeholder-link').forEach(link => {

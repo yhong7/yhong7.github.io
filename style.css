@@ -159,3 +159,10 @@ html{scroll-behavior:smooth;scroll-padding-top:82px}a:focus-visible,button:focus
  .welcome-banner{background-position:50% 50%}
  .welcome-wave{transform:none;will-change:auto}
 }
+
+/* Never paint the previous enlarged figure while another image is loading. */
+#figure-dialog img[hidden],#figure-dialog .figure-load-status[hidden]{display:none}
+.figure-load-status{display:flex;align-items:center;justify-content:center;gap:12px;min-width:min(70vw,580px);min-height:min(45vh,280px);margin:0;color:#687382;font-family:"Trebuchet MS",Helvetica,sans-serif;font-size:14px;text-align:center;padding:24px}
+#figure-dialog.is-loading .figure-load-status::before{content:"";width:20px;height:20px;flex:0 0 20px;border:2px solid #dce5ef;border-top-color:#527aa8;border-radius:50%;animation:figure-loading-spin .8s linear infinite}
+@keyframes figure-loading-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#figure-dialog.is-loading .figure-load-status::before{animation:none}}
